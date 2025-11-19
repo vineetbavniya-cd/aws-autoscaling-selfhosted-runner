@@ -217,7 +217,7 @@ if [ ! -f .runner ]; then
     --unattended \
     --replace \
     --labels "$LABELS" \
-    #--name "aws-github-runner-${DATE}" 
+    --name "aws-github-runner-${DATE}" 
 
   echo "#config complete  -- Step29" >> $logfile
 
